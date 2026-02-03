@@ -13,7 +13,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>17</maven.compiler.release>
-        <exec.mainClass>com.ubora.handscontrol.CameraView</exec.mainClass>
+        <exec.mainClass>com.ubora.handscontrol.app.HandsApp</exec.mainClass>
     </properties>
 
     <build>
@@ -35,8 +35,16 @@
 
         </plugins>
     </build>
-        <dependencies>
+<dependencies>
 
+    <dependency>
+    <groupId>org.bytedeco</groupId>
+    <artifactId>tensorflow-lite-platform</artifactId>
+    <version>2.8.0-1.5.7</version>
+</dependency>
+
+
+    <!-- tu opencv -->
     <dependency>
         <groupId>opencv.local</groupId>
         <artifactId>opencv</artifactId>

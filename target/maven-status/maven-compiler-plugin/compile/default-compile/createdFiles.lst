@@ -1,3 +1,12 @@
-com\ubora\handscontrol\CameraTest.class
 com\ubora\handscontrol\CameraView.class
+com\ubora\handscontrol\app\HandsApp.class
 com\ubora\handscontrol\App.class
+com\ubora\handscontrol\vision\HandDetector.class
+com\ubora\handscontrol\camera\CameraService.class
+com\ubora\handscontrol\control\MouseController.class
+com\ubora\handscontrol\vision\FrameProcessor.class
+com\ubora\handscontrol\vision\GestureInterpreter.class
+com\ubora\handscontrol\ui\Window.class
+com\ubora\handscontrol\CameraTest.class
+com\ubora\handscontrol\vision\TFHandDetector.class
+com\ubora\handscontrol\model\TFLiteModel.class
